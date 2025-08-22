@@ -4,20 +4,19 @@
 int main() {
     double a, b, c, discriminant, root1, root2;
 
-    // Input coefficients
+    
     printf("Enter coefficients a, b and c: ");
     scanf("%lf %lf %lf", &a, &b, &c);
 
-    // Check if 'a' is zero (not a quadratic equation)
     if (a == 0) {
         printf("Not a quadratic equation (a cannot be zero).\n");
         return 0;
     }
 
-    // Calculate discriminant
+  
     discriminant = b * b - 4 * a * c;
 
-    // Check discriminant and compute roots
+    
     if (discriminant > 0) {
         root1 = (-b + sqrt(discriminant)) / (2 * a);
         root2 = (-b - sqrt(discriminant)) / (2 * a);
